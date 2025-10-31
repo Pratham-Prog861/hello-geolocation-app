@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello App - Geolocation Greetings</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🌍 Hello App</h1>
+        <p class="subtitle">Personalized greetings in your native language</p>
+      </header>
+
+      <main>
+        <!-- Login Panel -->
+        <div id="loginPanel" class="panel">
+          <h2>Login</h2>
+          <form id="loginForm">
+            <div class="form-group">
+              <label for="username">Username</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your username"
+              />
+              <span class="error-message" id="usernameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+              />
+              <span class="error-message" id="passwordError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="languageOverride"
+                >Language Code Override (Optional)</label
+              >
+              <input
+                type="text"
+                id="languageOverride"
+                name="languageOverride"
+                placeholder="e.g., en, fr, es, de, it, ja, zh"
+              />
+              <span class="hint">Leave empty for auto-detection</span>
+            </div>
+
+            <div class="button-group">
+              <button type="submit" id="loginBtn" class="btn btn-primary">
+                Login
+              </button>
+              <button
+                type="button"
+                id="logoutBtn"
+                class="btn btn-secondary"
+                disabled
+              >
+                Logout
+              </button>
+            </div>
+          </form>
+
+          <div id="messageBox" class="message-box"></div>
+          <div id="loadingIndicator" class="loading-indicator">
+            <div class="spinner"></div>
+            <p>Loading your greeting...</p>
+          </div>
+        </div>
+
+        <!-- Geolocation Info Panel -->
+        <div id="geoPanel" class="panel geo-panel">
+          <h2>📍 Your Location Information</h2>
+          <div id="geoInfo" class="geo-info">
+            <p class="geo-placeholder">Login to see your location details</p>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>
+          Powered by <a href="http://ip-api.com" target="_blank">IP-API</a> &
+          <a href="https://fourtonfish.com/hellosalut/" target="_blank"
+            >HelloSalut</a
+          >
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
